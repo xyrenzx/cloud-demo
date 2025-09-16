@@ -13,6 +13,7 @@
   <component name="FileTemplateManagerImpl">
     <option name="RECENT_TEMPLATES">
       <list>
+        <option value="Interface" />
         <option value="Class" />
       </list>
     </option>
@@ -31,14 +32,21 @@
     <option name="showLibraryContents" value="true" />
   </component>
   <component name="PropertiesComponent">
+    <property name="ExpandSpringBootJavaOptionsPanel" value="true" />
     <property name="RunOnceActivity.OpenProjectViewOnStart" value="true" />
     <property name="RunOnceActivity.ShowReadmeOnStart" value="true" />
     <property name="jdk.selected.JAVA_MODULE" value="17" />
+    <property name="last_directory_selection" value="$PROJECT_DIR$/services/service-product/src/test/java/com/julius" />
     <property name="last_opened_file_path" value="$PROJECT_DIR$/services" />
     <property name="project.structure.last.edited" value="Modules" />
-    <property name="project.structure.proportion" value="0.0" />
-    <property name="project.structure.side.proportion" value="0.0" />
-    <property name="settings.editor.selected.configurable" value="MavenSettings" />
+    <property name="project.structure.proportion" value="0.125" />
+    <property name="project.structure.side.proportion" value="0.14306152" />
+    <property name="settings.editor.selected.configurable" value="preferences.pluginManager" />
+  </component>
+  <component name="RecentsManager">
+    <key name="CopyClassDialog.RECENTS_KEY">
+      <recent name="com.julius.order.bean" />
+    </key>
   </component>
   <component name="RunDashboard">
     <option name="configurationTypes">
@@ -47,7 +55,71 @@
       </set>
     </option>
   </component>
-  <component name="RunManager" selected="Spring Boot.ProductMainApplication">
+  <component name="RunManager" selected="Spring Boot.OrderMainApplication">
+    <configuration name="productApplicationTest.discovery" type="JUnit" factoryName="JUnit" temporary="true" nameIsGenerated="true">
+      <module name="service-product" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="com.julius.product.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <option name="PACKAGE_NAME" value="com.julius.product" />
+      <option name="MAIN_CLASS_NAME" value="com.julius.product.productApplicationTest" />
+      <option name="METHOD_NAME" value="discovery" />
+      <option name="TEST_OBJECT" value="method" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="productApplicationTest.nacosDiscovery" type="JUnit" factoryName="JUnit" temporary="true" nameIsGenerated="true">
+      <module name="service-product" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="com.julius.product.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <option name="PACKAGE_NAME" value="com.julius.product" />
+      <option name="MAIN_CLASS_NAME" value="com.julius.product.productApplicationTest" />
+      <option name="METHOD_NAME" value="nacosDiscovery" />
+      <option name="TEST_OBJECT" value="method" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="OrderMainApplication - 2" type="SpringBootApplicationConfigurationType" factoryName="Spring Boot" temporary="true">
+      <module name="service-order" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="com.julius.order.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <option name="SPRING_BOOT_MAIN_CLASS" value="com.julius.order.OrderMainApplication" />
+      <option name="PROGRAM_PARAMETERS" value="--server.port=8001" />
+      <option name="ALTERNATIVE_JRE_PATH" />
+      <option name="SHORTEN_COMMAND_LINE" value="NONE" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="OrderMainApplication - 3" type="SpringBootApplicationConfigurationType" factoryName="Spring Boot" temporary="true">
+      <module name="service-order" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="com.julius.order.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <option name="SPRING_BOOT_MAIN_CLASS" value="com.julius.order.OrderMainApplication" />
+      <option name="PROGRAM_PARAMETERS" value="--server.port=8002" />
+      <option name="ALTERNATIVE_JRE_PATH" />
+      <option name="SHORTEN_COMMAND_LINE" value="NONE" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
     <configuration name="OrderMainApplication" type="SpringBootApplicationConfigurationType" factoryName="Spring Boot" temporary="true" nameIsGenerated="true">
       <module name="service-order" />
       <extension name="coverage">
@@ -61,6 +133,16 @@
         <option name="Make" enabled="true" />
       </method>
     </configuration>
+    <configuration name="ProductMainApplication - 2" type="SpringBootApplicationConfigurationType" factoryName="Spring Boot">
+      <module name="service-product" />
+      <option name="SPRING_BOOT_MAIN_CLASS" value="com.julius.product.ProductMainApplication" />
+      <option name="PROGRAM_PARAMETERS" value="--server.port=9001" />
+      <option name="ALTERNATIVE_JRE_PATH" />
+      <option name="SHORTEN_COMMAND_LINE" value="NONE" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
     <configuration name="ProductMainApplication" type="SpringBootApplicationConfigurationType" factoryName="Spring Boot">
       <module name="service-product" />
       <option name="SPRING_BOOT_MAIN_CLASS" value="com.julius.product.ProductMainApplication" />
@@ -68,9 +150,22 @@
         <option name="Make" enabled="true" />
       </method>
     </configuration>
+    <list>
+      <item itemvalue="JUnit.productApplicationTest.discovery" />
+      <item itemvalue="JUnit.productApplicationTest.nacosDiscovery" />
+      <item itemvalue="Spring Boot.ProductMainApplication" />
+      <item itemvalue="Spring Boot.ProductMainApplication - 2" />
+      <item itemvalue="Spring Boot.OrderMainApplication" />
+      <item itemvalue="Spring Boot.OrderMainApplication - 2" />
+      <item itemvalue="Spring Boot.OrderMainApplication - 3" />
+    </list>
     <recent_temporary>
       <list>
         <item itemvalue="Spring Boot.OrderMainApplication" />
+        <item itemvalue="Spring Boot.OrderMainApplication - 3" />
+        <item itemvalue="Spring Boot.OrderMainApplication - 2" />
+        <item itemvalue="JUnit.productApplicationTest.nacosDiscovery" />
+        <item itemvalue="JUnit.productApplicationTest.discovery" />
       </list>
     </recent_temporary>
   </component>
